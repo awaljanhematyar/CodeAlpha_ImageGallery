@@ -1,0 +1,22 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#0b1020;color:#eef2ff}
+header{padding:42px 6vw 10px;text-align:center}h1{font-size:42px;margin:0}header p{color:#9aa8c7;margin:8px 0 24px}
+.controls{display:flex;flex-direction:column;gap:14px;align-items:center}
+#search{width:min(440px,90vw);padding:13px 18px;border-radius:999px;border:1px solid #2a3557;background:#131a30;color:#fff;font-size:15px;outline:none}
+#search:focus{border-color:#38bdf8}
+#filters{display:flex;gap:9px;flex-wrap:wrap;justify-content:center}
+#filters button{padding:9px 18px;border-radius:999px;border:1px solid #2a3557;background:#131a30;color:#c7d2ee;cursor:pointer;font-weight:600}
+#filters button.active{background:linear-gradient(135deg,#2563eb,#06b6d4);color:#fff;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;padding:30px 6vw 50px}
+.card{border-radius:18px;overflow:hidden;background:#131a30;border:1px solid #232d4d;cursor:pointer;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:#38bdf8}
+.card svg{display:block;width:100%;height:190px}
+.card .meta{padding:14px 16px;display:flex;justify-content:space-between;align-items:center}
+.card h3{margin:0;font-size:16px}.tag{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#38bdf8;font-weight:700}
+.empty{text-align:center;color:#9aa8c7;padding:40px}
+.lightbox{position:fixed;inset:0;background:rgba(4,6,14,.93);display:flex;align-items:center;justify-content:center;z-index:10}
+.lightbox[hidden]{display:none}
+.lightbox figure{margin:0;width:min(880px,86vw);text-align:center}
+.lightbox svg{width:100%;height:auto;max-height:72vh;border-radius:18px}
+.lightbox figcaption{margin-top:14px;font-size:17px;color:#dbe6ff}
+.lb-btn{position:absolute;background:rgba(255,255,255,.1);color:#fff;border:0;width:48px;height:48px;border-radius:50%;font-size:26px;cursor:pointer}
+.lb-btn:hover{background:rgba(255,255,255,.25)}.close{top:22px;right:22px}.prev{left:18px}.next{right:18px}

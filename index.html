@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CodeAlpha Image Gallery — Awal Jan Hematyar</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>Image Gallery</h1><p>CodeAlpha Frontend Development Internship · Filter, search and open any artwork</p>
+<div class="controls"><input id="search" type="search" placeholder="Search artwork…" aria-label="Search artwork">
+<nav id="filters"></nav></div></header>
+<main><div id="grid" class="grid"></div><p id="empty" class="empty" hidden>No artwork matches your search.</p></main>
+<div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true">
+<button class="lb-btn close" id="lbClose" aria-label="Close">✕</button>
+<button class="lb-btn prev" id="lbPrev" aria-label="Previous">‹</button>
+<figure><div id="lbArt"></div><figcaption id="lbCap"></figcaption></figure>
+<button class="lb-btn next" id="lbNext" aria-label="Next">›</button></div>
+<script src="script.js"></script></body></html>
